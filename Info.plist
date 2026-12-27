@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDisplayName</key>
+    <string>ScanToPay</string>
+    <key>NSCameraUsageDescription</key>
+    <string>ScanToPay uses the ultra-wide camera to read UPI QR codes.</string>
+    <key>NSPhotoLibraryUsageDescription</key>
+    <string>Pick a photo of a UPI QR code to read it.</string>
+    <key>LSApplicationQueriesSchemes</key>
+    <array>
+        <string>upi</string>
+        <string>gpay</string>
+        <string>tez</string>
+        <string>phonepe</string>
+        <string>paytmmp</string>
+        <string>paytm</string>
+        <string>credpay</string>
+        <string>cred</string>
+        <string>bhim</string>
+    </array>
+    <key>CFBundleURLTypes</key>
+    <array>
+        <dict>
+            <key>CFBundleURLName</key>
+            <string>com.example.UPIScan</string>
+            <key>CFBundleURLSchemes</key>
+            <array>
+                <string>upiscan</string>
+            </array>
+        </dict>
+    </array>
+    <key>UISupportedInterfaceOrientations</key>
+    <array>
+        <string>UIInterfaceOrientationPortrait</string>
+    </array>
+</dict>
+</plist>

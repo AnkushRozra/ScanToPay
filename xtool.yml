@@ -1,0 +1,5 @@
+version: 1
+bundleID: com.example.UPIScan
+infoPath: Info.plist
+# No widget extension: xtool 1.26 builds widget extensions without their code.
+# The flashlight is reached through a Shortcut that opens upiscan://flashlight.
